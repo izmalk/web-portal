@@ -5,7 +5,8 @@ Personal web portal. Built with [Hugo](https://gohugo.io) using the [Poison](htt
 Agent guidance is in [AGENTS.md](AGENTS.md). Portfolio structure and editorial
 conventions are in [PORTFOLIO.md](PORTFOLIO.md).
 
-To build and serve via local web-server:
+Use the Hugo version pinned in the [deployment workflow](.github/workflows/hugo.yml).
+To preview the site locally, run
 
 ```shell
 hugo server

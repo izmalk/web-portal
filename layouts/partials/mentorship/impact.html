@@ -1,4 +1,4 @@
-{{- with .Site.Data.mentorship -}}
+{{- with hugo.Data.mentorship -}}
 {{- $roundedMinutes := mul (div .minutes 1000) 1000 -}}
 <section class="mentorship-impact" aria-label="Mentoring impact on ADPList">
   <div class="mentorship-impact-body">

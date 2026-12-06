@@ -9,8 +9,8 @@
 {{ $documentation := where $projects "Params.collection" "documentation" }}
 {{ $tools := where $projects "Params.collection" "ne" "documentation" }}
 {{ $collections := slice
-  (merge site.Data.portfolio.documentation (dict "projects" $documentation))
-  (merge site.Data.portfolio.tools (dict "projects" $tools))
+  (merge hugo.Data.portfolio.documentation (dict "projects" $documentation))
+  (merge hugo.Data.portfolio.tools (dict "projects" $tools))
 }}
 <nav class="portfolio-collections" aria-label="Catalogue categories">
   {{ range $collections }}

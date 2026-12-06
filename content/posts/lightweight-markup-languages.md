@@ -6,6 +6,8 @@ draft: false
 
 In the innovative landscape of technical writing, the Docs-as-Code approach revolutionizes how we create, manage, and publish documentation. Central to this paradigm shift are three lightweight markup languages: Markdown, reStructuredText, and AsciiDoc. Each brings its unique strengths to the forefront, enabling seamless integration of documentation into the software development workflow.
 
+<!--more-->
+
 - **Markdown** stands out for its simplicity and widespread adoption. From GitHub repositories to blogging platforms, its straightforward syntax ensures that documentation is easily readable by humans and machines alike, making it the go-to choice for quick, effective content creation.
 
 - **reStructuredText** (reST), deeply entrenched in the Python community, offers a rich set of features and flexibility, making it ideal for technical documentation that requires detailed structuring and cross-referencing. Its compatibility with Sphinx turns complex documentation projects into navigable, well-organized web pages.

@@ -1,5 +1,5 @@
 baseURL = "https://izmalk.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Vladimir Izmalkov"
 theme = "poison"
 [pagination]

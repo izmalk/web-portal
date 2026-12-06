@@ -55,7 +55,7 @@ package manager or framework for a routine content or styling change.
 | Build into a disposable location | `hugo --destination /tmp/web-portal-build --cacheDir /tmp/web-portal-cache` |
 | Check whitespace errors | `git diff --check` |
 
-- Use the Hugo Extended version pinned in `.github/workflows/hugo.yml` as the
+- Use the Hugo version pinned in `.github/workflows/hugo.yml` as the
   deployment compatibility reference. Consult that file rather than copying a
   version number into new instructions. Installing a newer local Hugo does not
   authorize changing the CI toolchain.
